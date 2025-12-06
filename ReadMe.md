@@ -6,7 +6,7 @@ https://github.com/Azure/azure-sdk-for-python/issues/37491
 ## Bootstrap Code For Linux 
 #!/bin/bash    
 rm -rf fastapi    
-git clone https://github.com/SreeVeerDevOps/python-fastapi-docker-public.git fastapi      
+git clone https://github.com/VNaveen124/pythondemoproject.git fastapi      
 cd fastapi     
 pip3 install -r requirements.txt    
 uvicorn main:app --host 0.0.0.0 --port 8001 --reload &
@@ -18,7 +18,7 @@ uvicorn main:app --host 0.0.0.0 --port 443 \
 ```
 
 ## Deploying To Azure App Services:
-1. Create branch azb48-appsvc-dev  and Download zip https://github.com/SreeVeerDevOps/python-fastapi-docker-public.git to local.   
+1. Create branch azb48-appsvc-dev  and Download zip https://github.com/VNaveen124/pythondemoproject.git to local.   
 
 2. Deploy new azure appservice with Python 3.10 platform.  
 
