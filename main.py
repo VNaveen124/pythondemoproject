@@ -27,12 +27,12 @@ con_name = os.getenv("HOSTNAME")
 b_name = os.getenv("DEPLOYMENT_BRANCH")
 app_name = os.getenv("APP_NAME")
 if b_name:
-    branch_name = b_name
+    branch_name = main
 else:
-    branch_name = 'NOT-A-GIT-REPO'
+    branch_name = 'Master'
 
 if app_name is None:
-    app_name = "FASTAPI-DEMO-APP-DEFAULT"
+    app_name = "FASTAPI-DEMO"
 else:
     app_name = app_name
 

@@ -1,7 +1,7 @@
 ARG BASE_IMAGE=python
 ARG UBUNTU_VERSION=3.12-slim
 FROM ${BASE_IMAGE}:${UBUNTU_VERSION}
-LABEL author="Sreeharsha Veerapalli" email="demouser@gmail.com"
+LABEL author="Naveen" email="naveenkumarvelanati@gmail.com@gmail.com"
 WORKDIR /app
 RUN apt update && apt install -y python3-pip jq net-tools tree unzip
 COPY requirements.txt requirements.txt
